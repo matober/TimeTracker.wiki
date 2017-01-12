@@ -5,3 +5,4 @@
 2:50 - 5:10 GitHub Bootcamp
 
 ![](https://docs.google.com/a/mail.gvsu.edu/document/d/1CHCKX0Vqj_7JUC0c8RRPio6SV1WrtQJOa0BwjWB9-MM/edit?usp=sharing)
+[https://docs.google.com/a/mail.gvsu.edu/document/d/1CHCKX0Vqj_7JUC0c8RRPio6SV1WrtQJOa0BwjWB9-MM/edit?usp=sharing](https://docs.google.com/a/mail.gvsu.edu/document/d/1CHCKX0Vqj_7JUC0c8RRPio6SV1WrtQJOa0BwjWB9-MM/edit?usp=sharing)
