@@ -6,3 +6,12 @@
 
 ![](https://docs.google.com/a/mail.gvsu.edu/document/d/1CHCKX0Vqj_7JUC0c8RRPio6SV1WrtQJOa0BwjWB9-MM/edit?usp=sharing)
 [https://docs.google.com/a/mail.gvsu.edu/document/d/1CHCKX0Vqj_7JUC0c8RRPio6SV1WrtQJOa0BwjWB9-MM/edit?usp=sharing](https://docs.google.com/a/mail.gvsu.edu/document/d/1CHCKX0Vqj_7JUC0c8RRPio6SV1WrtQJOa0BwjWB9-MM/edit?usp=sharing)
+
+1/12/17
+8:30 pm - 9:00 pm Ruby on Rails code academy tutorial
+
+1/14/17 
+1:20pm - 2:43pm Ruby on Rails code academy tutorial
+
+1/16/17
+4:15pm - 5:30 pm Attempted to install rails on my computer
