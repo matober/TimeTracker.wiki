@@ -9,4 +9,5 @@ Completion of Git boot camp
 11:25 AM - 12:10 PM Worked on Git Boot Camp  
 
 1/17  
+
 1:30 PM - 2:00 PM Installed Rails and worked on base files
