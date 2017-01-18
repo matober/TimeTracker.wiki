@@ -15,3 +15,9 @@
 
 1/16/17
 4:15pm - 5:30 pm Attempted to install rails on my computer
+
+1/17/17
+4:00 pm - 5:15 pm Team meeting, discussed experience, wrote the prospectus together, discussed possible questions to ask client on Friday, set up google hangouts.
+
+1/18/17
+4:15 pm - 5:30 Revised and edited prospectus.
