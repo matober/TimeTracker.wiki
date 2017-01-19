@@ -1,6 +1,6 @@
 Team Members
 
-Kristopher Trevino
+_**Kristopher Trevino**_
 
 Technical Strengths: Software development experience in Java, C/C++, Bash, proficient with Linux. 
 
