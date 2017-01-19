@@ -2,21 +2,21 @@ Team Members
 
 _**Kristopher Trevino**_
 
-Technical Strengths: Software development experience in Java, C/C++, Bash, proficient with Linux. 
+**Technical Strengths**: Software development experience in Java, C/C++, Bash, proficient with Linux. 
 
-Areas of Growth: Hope to gain experience with web application development, experience with GitHub, Ruby and Ruby on Rails, and SQL. 
+**Areas of Growth**: Hope to gain experience with web application development, experience with GitHub, Ruby and Ruby on Rails, and SQL. 
 
-Andy Vuong
+_**Andy Vuong**_
 
-Technical Strengths: Experience with Java and C/C++, basic proficiency with Linux, proficiency with SQL, excited to learn web application development with Ruby on Rails
+**Technical Strengths**: Experience with Java and C/C++, basic proficiency with Linux, proficiency with SQL, excited to learn web application development with Ruby on Rails
 
-Areas of Growth: Improved experience on web application development, experience on Ruby on Rails, and improved proficiency on SQL.
+**Areas of Growth**: Improved experience on web application development, experience on Ruby on Rails, and improved proficiency on SQL.
 
-Maxwell Tober
+_**Maxwell Tober**_
 
-Technical Strengths: Proficient Ruby Programmer, Experienced in Java, C/C++, Proficient in Linux, Minor experience with web development, Basic SQL experience
+**Technical Strengths**: Proficient Ruby Programmer, Experienced in Java, C/C++, Proficient in Linux, Minor experience with web development, Basic SQL experience
 
-Areas of Growth: Better understanding of web development procedures, learning better team and time management skills, more experience with version control through GitHub, gain more experience with SQL or similar database management software
+**Areas of Growth**: Better understanding of web development procedures, learning better team and time management skills, more experience with version control through GitHub, gain more experience with SQL or similar database management software
 
 Project Description:
 Our team is tasked with developing a time tracker software for Zachary Kurmas. A time tracker software is primarily used to keep track of time spent on tasks or activities. The software will allow one to make more efficient use of their time by planning out their day. 
