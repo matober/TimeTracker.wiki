@@ -10,4 +10,5 @@ Completion of Git boot camp
 
 1/17  
 
-1:30 PM - 2:00 PM Installed Rails and worked on base files
+1:30 PM - 2:00 PM Installed Rails and worked on base files  
+4:00 PM - 5:35 PM Team meeting, worked on Prospectus, discussed meeting with client
