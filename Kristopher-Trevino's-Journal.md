@@ -21,3 +21,9 @@
 
 1/18/17
 4:15 pm - 5:30 Revised and edited prospectus.
+
+1/18/17
+7:00 pm - 7:10 pm Team meeting to talk about prospectus before pushing it.
+
+1/20/17
+9:00 am - 9:35 am meeting with Kurmas, discussed project and gathering information about TaskTimer features
