@@ -18,3 +18,8 @@ Meeting Notes:
 Tips from Kurmas:
 * Priorities first,  then do additional features
 * Have fluidity in layout so can try different stuff, and can go back easily 
+
+Additional Notes:
+
+https://drive.google.com/open?id=0B6NXrmylxf5RbW1HRldJbXR5OTk2cHZZWHNnMGw0Zkd5dHY0
+https://drive.google.com/open?id=0B6NXrmylxf5RY3UzNEU4N1pwQ0Q5XzJxazhHQVR6YjRfcVJn
