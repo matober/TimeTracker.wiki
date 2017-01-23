@@ -11,7 +11,7 @@
   4:00 PM - 5:30 PM: Team Meeting at GVSU Library and worked on Prospectus
 
 # 01-18-17
-  7:00 PM - 7:15 PM: Team Meeting via Google Hangouts to finish up Prospectus
+  7:00 PM - 7:19 PM: Team Meeting via Google Hangouts to finish up Prospectus
 
 # 01-20-17
   9:00 AM - 9:45 AM: Meeting with client to discuss specifics for project
