@@ -19,3 +19,6 @@ Completion of Git boot camp
 
 1/20  
 9:00 AM - 9:35 AM Met with Professor Kurmas discussing the project
+
+1/24  
+4:00 PM - 5:25 PM Met with group and discussed proceeding with Feasibility Report
