@@ -15,4 +15,7 @@ Completion of Git boot camp
 
 1/18  
 
-7:40 - 7:55 PM Reviewed Prospectus Document
+7:40 PM - 7:55 PM Reviewed Prospectus Document
+
+1/20  
+9:00 AM - 9:35 AM Met with Professor Kurmas discussing the project
