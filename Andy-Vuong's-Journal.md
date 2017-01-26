@@ -15,3 +15,13 @@
 
 # 01-20-17
   9:00 AM - 9:45 AM: Meeting with client to discuss specifics for project
+
+# 01-24-17
+  4:00 PM - 5:30 PM: 
+  Team meeting at GVSU Library
+  Set up Ruby on Rails 
+
+# 01-25-17
+  6:30 PM - 9:30 PM: 
+  Dabbled with Ruby on Rails and created a basic page                    
+  Learned a bit about HTML language and how to set up layouts
