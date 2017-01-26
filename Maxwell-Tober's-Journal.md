@@ -22,3 +22,7 @@ Completion of Git boot camp
 
 1/24  
 4:00 PM - 5:25 PM Met with group and discussed proceeding with Feasibility Report
+
+1/26  
+12:00 PM - 3:45 PM Worked on getting basic app deployed to Heroku as well as database troubleshooting  
+4:00 PM - 5:00 PM Group meeting discussing presentation materials and document
