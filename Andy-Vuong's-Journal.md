@@ -29,3 +29,12 @@
   Dabbled with Ruby on Rails and created a basic page 
                    
   Learned a bit about HTML language and how to set up layouts
+
+# 01-26-17
+  4:00 PM - 5:00 PM:
+  Group meeting at GVSU library
+  Discussed plans for feasibility report plans and deployment of application to Heroku
+
+# 01-27-17
+  9:00 AM - 9:15 AM:
+  Meeting with customer for update on progress
