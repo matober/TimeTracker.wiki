@@ -27,3 +27,26 @@
 
 1/20/17
 9:00 am - 9:35 am meeting with Kurmas, discussed project and gathering information about TaskTimer features
+
+1/23/17
+5:00 pm - 5:42 pm Worked on creating a test web page in localhost.
+
+1/24/17
+4:00 pm - 5:30 pm Team meeting, discussed next steps and created issues in Git
+
+1/25/17
+4:30 p - 5:00 pm Tested pushing local repository to Github
+
+1/26/17
+3:00 pm - 3:50 pm Worked on creating a database in Rails.
+
+1/26/17
+4:00 pm - 5:30 pm Team meeting, deployed Max's test application to Heroku and made sure team had the same software installed.
+
+1/29/17
+2:00 pm - 4:00 pm Troubleshooting rails on local computer to get postgresql working and running Max's code in Github
+
+1/29/17
+7:00 pm - 8:30 pm Added second page to the code pulled from Github and started tutorial of html and css on codeacademy.com
+
+Total Work so far: 1125 mins
