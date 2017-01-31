@@ -41,3 +41,20 @@
   9:00 AM - 9:15 AM:
 
   Meeting with customer for update on progress
+
+# 01-29-17
+
+  7:00 PM - 9:00 PM:
+  
+  Troubleshooting with PostgreSQL
+
+# 01-30-17
+
+  10:00 AM - 11:00 AM:
+
+  PostgreSQL up and working
+  Able to run test application locally
+
+  7:00 PM - 7:30 PM:
+
+  Google Hangout Meeting with team to discuss feasibility presentations
