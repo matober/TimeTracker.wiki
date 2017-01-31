@@ -53,6 +53,7 @@
   10:00 AM - 11:00 AM:
 
   PostgreSQL up and working
+
   Able to run test application locally
 
   7:00 PM - 7:30 PM:
