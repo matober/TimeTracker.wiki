@@ -59,3 +59,6 @@
   7:00 PM - 7:30 PM:
 
   Google Hangout Meeting with team to discuss feasibility presentations
+
+
+**Total Time Spent: 729 min.**
