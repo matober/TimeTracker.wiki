@@ -12,7 +12,7 @@ Our code repository will be organized with multiple branches. Our master branch 
 
 ## Database Information
     
-    We are using PostgreSQL for our database system. This decision was based on an attempt to homogenize our database system with Heroku as it already uses the same database. Therefore for ease of use we decided to use the same system.
+We are using PostgreSQL for our database system. This decision was based on an attempt to homogenize our database system with Heroku as it already uses the same database. Therefore for ease of use we decided to use the same system.
 
 ## System Organization
     
