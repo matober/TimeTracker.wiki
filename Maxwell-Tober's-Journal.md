@@ -27,7 +27,7 @@ Completion of Git boot camp
 12:00 PM - 3:45 PM Worked on getting basic app deployed to Heroku as well as database troubleshooting  
 4:00 PM - 5:00 PM Group meeting discussing presentation materials and document
 
-1/27
+1/27  
 9:00 AM - 9:15 AM Meeting with client
 
 1/30  
