@@ -3,44 +3,47 @@ Completion of Git boot camp
 [[images/ss.png]]
 
 
-**1/12**  
+#**1/12**  
 
 10:00 AM - 11:00 AM Researched Ruby on Rails  
 11:25 AM - 12:10 PM Worked on Git Boot Camp  
 
-**1/17**  
+#**1/17**  
 
 1:30 PM - 2:00 PM Installed Rails and worked on base files  
 4:00 PM - 5:35 PM Team meeting, worked on Prospectus, discussed meeting with client
 
-**1/18**  
+#**1/18**  
 
 7:40 PM - 7:55 PM Reviewed Prospectus Document
 
-**1/20**
+#**1/20**
   
 9:00 AM - 9:35 AM Met with Professor Kurmas discussing the project
 
-**1/24**
+#**1/24**
   
 4:00 PM - 5:25 PM Met with group and discussed proceeding with Feasibility Report
 
-**1/26**
+#**1/26**
   
 12:00 PM - 3:45 PM Worked on getting basic app deployed to Heroku as well as database troubleshooting  
 4:00 PM - 5:00 PM Group meeting discussing presentation materials and document
 
-**1/27**
+#**1/27**
   
 9:00 AM - 9:15 AM Meeting with client
 
-**1/30**  
+#**1/30**
+  
 4:00 PM - 6:00 PM AJAX tutorials  
 6:00 PM - 7:00 PM Work on presentation  
 7:00 PM - 7:30 PM Group meeting via Hangouts
 
-**1/31**  
+#**1/31**
+  
 4:00 PM - 5:30 PM Group meeting, work on Feasibility Document
 
-**2/2**  
+#**2/2**
+  
 12:00 PM - 1:00 PM Fixing AJAX issues
