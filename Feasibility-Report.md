@@ -4,7 +4,7 @@ The language we will be implementing is Ruby. We chose Ruby due to its simplicit
 
 ## Frameworks/Libraries
 
-The frameworks we will be using is Ruby on Rails and Bootstrap. Ruby on Rails will be the primary framework for building our web application. Rails is equipped with a large library known as Gems that will aid us in developing the application. Bootstrap is a front end framework that will primarily be used to design the user interface. 
+The frameworks we will be using is Ruby on Rails and Bootstrap. Ruby on Rails will be the primary framework for building our web application. Rails is equipped with a large library known as Gems that will aid us in developing the application. Bootstrap is a front end framework that will primarily be used to design the user interface. Javascript and Ajax will allow us to reduce the amount of time needed to refresh a page, thus increasing the speed of the application.
 
 ## Code Repository Organization
     
@@ -38,7 +38,7 @@ Due to our inexperience with creating web applications, we do not plan to assign
 
 ## Schema
 
-
+https://drive.google.com/open?id=0B6NXrmylxf5RclZadzZPQlRmY2c
 
 This is our schema as of now and it is subject to change as development of the application continues. We intend to have a User entity that uses both an Email Address and User ID (Username) as the key. The Activity will be a weak entity and will have Name as its weak key as well User ID and Email Address as its foreign keys. 
 
