@@ -60,5 +60,15 @@
 
   Google Hangout Meeting with team to discuss feasibility presentations
 
+# 01-31-17
+
+  2:30 PM - 3:30 PM
+
+  Read chapters 1-2 of "Ruby on Rails Tutorial" textbook by Michael Hardt 
+
+ 
+
+
+
 
 **Total Time Spent: 729 min.**
