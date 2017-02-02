@@ -28,8 +28,8 @@ Completion of Git boot camp
 4:00 PM - 5:00 PM Group meeting discussing presentation materials and document
 
 1/30  
-4:00 PM - 6:00 PM AJAX tutorials
-6:00 PM - 7:00 PM Work on presentation
+4:00 PM - 6:00 PM AJAX tutorials  
+6:00 PM - 7:00 PM Work on presentation  
 7:00 PM - 7:30 PM Group meeting via Hangouts
 
 1/31  
