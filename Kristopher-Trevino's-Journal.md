@@ -50,3 +50,23 @@
 7:00 pm - 8:30 pm Added second page to the code pulled from Github and started tutorial of html and css on codeacademy.com
 
 Total Work so far: 1125 mins
+
+1/30/17
+2:00 pm - 4:00 pm Codeacademy tutorial on HTML and CSS, tested it on project files.
+
+1/30/17
+5:00 pm - 6:00 pm Research on Javascript Ajax, watched youtube videos and attempted to test calls on local machine.
+
+1/30/17
+7:00 pm - 7:30 pm Team meeting, discussed tomorrow's feasibility presentation and updated each other on work done.
+
+1/31/17
+4:00 pm - 5:30 pm Team meeting, worked on completing feasibility report, discussed sprints.
+
+2/1/17
+2:50 pm - 4:50 pm Downloaded Bootstrap and tested creating a view for the web page.
+
+2/2/17
+4:00 pm - 6:45 pm Team meeting, created schema, completed and edited feasibility report.
+
+Total Work so far: 1720 mins
