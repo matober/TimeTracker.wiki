@@ -62,13 +62,24 @@
 
 # 01-31-17
 
-  2:30 PM - 3:30 PM
+  2:30 PM - 3:30 PM:
 
   Read chapters 1-2 of "Ruby on Rails Tutorial" textbook by Michael Hardt 
 
+ 4:00 PM - 5:30 PM:
+
+ Group meeting at GVSU Library to work on Feasibility Report
+
+# 02-02-17
  
+  4:00 PM - 7:00 PM
+
+  Group meeting in Data Communication Labs to finish up and refine feasibility report
 
 
 
 
-**Total Time Spent: 729 min.**
+
+
+
+**Total Time Spent: 1059 min.**
