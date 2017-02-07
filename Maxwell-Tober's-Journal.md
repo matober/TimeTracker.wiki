@@ -58,4 +58,4 @@ Completion of Git boot camp
 
 #**Time spent so far**
 
-20 hours 40 minutes
+1240 minutes
