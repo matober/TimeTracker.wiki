@@ -47,3 +47,15 @@ Completion of Git boot camp
 #**2/2**
   
 12:00 PM - 1:00 PM Fixing AJAX issues
+
+#**2/3**  
+
+4:00 PM - 6:00 PM Group Meeting
+
+#**2/5**
+
+3:00 PM - 4:35 PM Figuring out Bootstrap
+
+#**Time spent so far**
+
+20 hours 40 minutes
