@@ -56,6 +56,5 @@ Completion of Git boot camp
 
 3:00 PM - 4:35 PM Figuring out Bootstrap
 
-##**Time spent so far**
 
-1240 minutes
+**Total time:** 1240 minutes
