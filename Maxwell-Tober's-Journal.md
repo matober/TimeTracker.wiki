@@ -56,5 +56,13 @@ Completion of Git boot camp
 
 3:00 PM - 4:35 PM Figuring out Bootstrap
 
+#**2/7**
 
-**Total time:** 1240 minutes
+4:00 PM - 4:30 PM Group Meeting
+
+#**2/8**
+
+3:00 PM - 5:20 PM Work on project login
+
+
+**Total time:** 1410 minutes
