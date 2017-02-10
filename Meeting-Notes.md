@@ -23,3 +23,8 @@ Additional Notes:
 
 https://drive.google.com/open?id=0B6NXrmylxf5RbW1HRldJbXR5OTk2cHZZWHNnMGw0Zkd5dHY0
 https://drive.google.com/open?id=0B6NXrmylxf5RY3UzNEU4N1pwQ0Q5XzJxazhHQVR6YjRfcVJn
+
+# 02-10-17
+
+Notes:
+https://drive.google.com/open?id=0B6NXrmylxf5RaG5TX3NYdlNsTHJtVmNLeDlSUFZBUkxYa3B3
