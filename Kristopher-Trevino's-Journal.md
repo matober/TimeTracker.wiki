@@ -70,3 +70,16 @@ Total Work so far: 1125 mins
 4:00 pm - 6:45 pm Team meeting, created schema, completed and edited feasibility report.
 
 Total Work so far: 1720 mins
+
+2/6/17
+6:00 pm - 9:00 pm Worked on creating a storyboard for layout of web application
+
+2/7/17
+2:00 pm - 3:00 pm Started creating a timeline for sprint 1, added issues to GitHub
+3:00 pm - 3:45 pm Did research on the classes used by Ruby on rails - ActiveRecord and its methods
+
+2/8/17
+6:00 pm - 9:00 pm Created model and controller for Activity class, troubleshooted errors, watched tutorials on Youtube.
+
+2/9/17
+4:00 pm - 6:00 pm Team meeting - troubleshooted errors with code, reviewed and merged code on GitHub.               
