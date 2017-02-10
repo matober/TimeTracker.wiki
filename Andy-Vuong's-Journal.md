@@ -77,9 +77,51 @@
   Group meeting in Data Communication Labs to finish up and refine feasibility report
 
 
+# 02-04-17
+
+  8:00 PM - 9:30 PM
+
+  Researched a little bit on how to create buttons on Bootstrap
+  Read about halfway into Chapter 3 of the Ruby on Rails Tutorial textbook
+
+
+# 02-05-17
+
+  9:30 PM - 10:00 PM
+  
+  Finished chapter 3 of the Ruby on Rails Tutorial textbook
+
+# 02-06-17
+
+  1:30 PM - 2:45 PM
+  Created a User database and model to obtain more experience on Ruby on Rails
+  Read a bit on Chapter 6 of the Ruby on Rails Tutorial textbook where the book teaches how to create a user database
+  and sign-up pages
+
+# 02-07-17
+
+ 4:00 PM - 4:30 PM
+ Short group meeting to assign roles
+ Role obtained was creating Activities and User databases
+
+# 02-08-17
+  
+  8:00 PM - 9:30 PM
+  Recreated the User database for Postgres and created the Activities database
+
+# 02-09-17
+
+  4:00 PM - 6:00 PM
+  
+   Group meeting to merge code and discussed any problems we had
+
+
+# 02-10-17
+  
+  9:00 AM - 9:30 AM
+
+  Meeting with customer to update them on our progress
 
 
 
-
-
-**Total Time Spent: 1059 min.**
+**Total Time Spent: 1524 min.**
