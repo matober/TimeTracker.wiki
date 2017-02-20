@@ -122,6 +122,48 @@
 
   Meeting with customer to update them on our progress
 
+# 02-12-17
+
+  8:30 PM - 9:30 AM
+
+  Worked on creating a button to add the activity and display it on a page
+
+# 02-14-17
+
+  2:30 PM - 3:30 PM
+
+  Re-read some chapters of the Ruby on Rails Tutorial (specifically Chapter 3-4)
+
+  4:00 PM - 5:00 PM
+
+  Group meeting to inform the member that was absent from the last customer update meeting to update them
+
+# 02-16-17
+
+  4:00 PM - 6:00 PM
+
+  Group meeting where we attempted to troubleshoot Bootstrap
+
+# 02-17-17
+
+  9:00 AM - 9:20 AM
+
+  Meeting with customer to update on progress and information about issues with Bootstrap
+
+# 02-18-17
+
+  5:00 PM - 7:00 PM
+
+  Found a solution to our Bootstrap problem and downloaded Kristopher's Bootstrap HTML file and used it as a template
+  to create my activities display page
+
+  Also worked on linking the button on that page to a separate create page for activities
+
+# 02-19-17
+ 
+  6:10 PM - 8:00 PM
+
+  Group meeting for working on the Sprint 1 Report
 
 
-**Total Time Spent: 1524 min.**
+**Total Time Spent: 2074 min.**
