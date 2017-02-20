@@ -85,6 +85,6 @@ Completion of Git boot camp
 6:55 PM - 7:50 PM Group Meeting
 
 #**2/20** 
-11:00 PM - 1:00 PM Group Meeting
+11:00 AM - 2:00 PM Group Meeting
 
-**Total time:** 2455 minutes
+**Total time:** 2515 minutes
