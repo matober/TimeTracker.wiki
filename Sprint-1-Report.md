@@ -1,0 +1,20 @@
+# Intended Progress
+Our intended progress was to get the basic features of the time tracker implemented. These features include, but are not limited to, the ability to add and delete activities, create a navigation bar, create a user login page, and create interactive bubbles for the user to keep track of their time spent on activities. 
+For adding and deleting activities, we planned for the user to type in the name of their activity and when they click on the “add activity” button, the activity would be created in the database and displayed on the home view. 
+The interactive bubbles for the time tracker were intended to be images where when the user clicked on the bubble, the image would swap to a “filled” bubble. 
+Finally, we planned to implement a user login page, with the ability for users to input their email and password, thus creating an account in the web application. 
+
+# Progress Reflection
+We have managed to complete most of the planned features for sprint 1. So far we have successfully created a database table for Users that stores information such as email address and password. We have also created a database table for Activities that includes information such as activity name, date, and total time spent. Models and controllers for Users and Activities have also been created with the capabilities of adding entries to the database.
+    A page for adding activities and a page for a user login have been created. The login page allows users to interact by typing in information and clicking buttons, but has not been linked to the database. Therefore authentication of a user is not yet working. The activities page allows a user to type in the name of an activity and click on the corresponding button to add the activity to the database. The activities information stored in the database is also able to display on the page. A navigation bar has been created to help users navigate the application more easily. However, the buttons on the navigation bar are not currently working. Bubbles for keeping track of time spent on an activity have been created. These bubbles are capable to “fill in” once selected using Javascript. Although users are able to interact with these bubbles, they do not yet communicate with the database and store the amount of time spent for an activity. They also do not currently display on the activities page.    
+
+
+# Problems Encountered
+    One of the major problems we encountered was getting Bootstrap running properly. We decided to use Bootstrap because of how easy it made creating the UI, but we had complications in getting the Bootstrap assets to load properly when launching the web page. After much work we were able to get Bootstrap functioning properly which simplified our UI development. We also had some difficulty setting up the bubbles that keep track of time. Initially we were only able to use check boxes for this segment but eventually found a way to use two different images that change when they are clicked. This made things slightly more difficult code-wise, but makes the interface much more appealing. 
+
+# Projected Progress
+For the next sprint, we intend to implement any features that are missing from sprint 1. One of which is allowing a user to create an account. While we have a sign-up page template, we have not yet implemented the action of creating an account with the given inputs from the user.
+After we finish implemented the missing features from sprint 1, we will focus our attention on the sprint 2 goals. The sprint 2 goals include, but are not limited to, creating a hierarchy for activities so that users can group activities for better management, displaying total time spent for that activity for a given day, and re-organizing the user interface layout to make it look cleaner. 
+
+# Conclusion
+    The project is advancing at a steady rate so far. We believe that from here on out the project should advance much faster now that we have Bootstrap working properly as well as the basic framework laid out. The issues we had in the beginning slowed down some progress but we should easily make that up in sprint 2 and sprint 3. 
