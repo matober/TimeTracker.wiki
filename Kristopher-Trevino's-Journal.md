@@ -107,3 +107,4 @@ Total Work so far: 1720 mins
 2/20/17
 11:00 am - 1:00 pm Team meeting - submitted sprint report, worked on merging team code together.        
 
+Total time worked so far: 2855
