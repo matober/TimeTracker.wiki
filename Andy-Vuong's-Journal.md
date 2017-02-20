@@ -165,5 +165,10 @@
 
   Group meeting for working on the Sprint 1 Report
 
+# 02-20-17
 
-**Total Time Spent: 2074 min.**
+  11:00 AM - 2:00 PM
+
+  Group meeting to merge code and finish up Sprint 1 report and presentation
+
+**Total Time Spent: 2254 min.**
