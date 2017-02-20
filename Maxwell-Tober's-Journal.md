@@ -73,4 +73,15 @@ Completion of Git boot camp
 #**2/15**  
 3:00 PM - 5:20 PM Work on creating buttons
 
+#**2/16**  
+4:00 PM - 6:00 PM Group meeting  
+7:00 PM - 8:15 PM More work on buttons
+
+#**2/18**  
+3:25 PM - 4:50 PM Reloading buttons on click
+
+#**2/19**  
+4:00 PM - 5:30 PM Javascript and button reloading
+
+
 **Total time:** 1910 minutes
