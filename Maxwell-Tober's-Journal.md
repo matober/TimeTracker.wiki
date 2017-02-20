@@ -82,6 +82,9 @@ Completion of Git boot camp
 
 #**2/19**  
 4:00 PM - 5:30 PM Javascript and button reloading
+6:55 PM - 7:50 PM Group Meeting
 
+#**2/20** 
+11:00 PM - 1:00 PM Group Meeting
 
-**Total time:** 1910 minutes
+**Total time:** 2455 minutes
