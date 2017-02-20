@@ -82,4 +82,28 @@ Total Work so far: 1720 mins
 6:00 pm - 9:00 pm Created model and controller for Activity class, troubleshooted errors, watched tutorials on Youtube.
 
 2/9/17
-4:00 pm - 6:00 pm Team meeting - troubleshooted errors with code, reviewed and merged code on GitHub.               
+4:00 pm - 6:00 pm Team meeting - troubleshooted errors with code, reviewed and merged code on GitHub. 
+
+2/14/17
+11:00 am - 1:00 pm Began creating we page for activities view, and carousel to display information.
+2:00 pm - 4:00 pm Troubleshooting not being able to render bootstrap components.
+
+2/15/17
+2:00 pm - 5:00 pm Troubleshooting errors with rendering bootstrap navigation bar.
+
+2/16/17
+12:00 pm - 1:00 pm Built navigation bar in html.
+3:00 pm - 4:00 pm Watched tutorial on ajax and jquery because carousel in bootstrap probably won't be effective to use in our web application.
+4:00 pm - 6:00 pm Team meeting - troubleshooted bootstrap, created button to add activity.
+
+2/17/17
+9:00 am - 9:20 am Group meeting with Kurmas to update on weekly progress.
+
+2/19/17
+1:30 pm - 2:30 pm Created login page
+3:00 pm - 5:45 pm Created login page
+6:00 pm - 8:00 pm Team meeting google hangouts - created sprint report and updated each other on progress made.   
+
+2/20/17
+11:00 am - 1:00 pm Team meeting - submitted sprint report, worked on merging team code together.        
+
