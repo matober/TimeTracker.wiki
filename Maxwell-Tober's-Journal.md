@@ -65,38 +65,49 @@ Completion of Git boot camp
 3:00 PM - 5:20 PM Work on project login
 
 #**2/9**  
+
 4:00 PM - 6:00 PM Group meeting, merging branches
 
 #**2/14**  
+
 7:00 PM - 8:25 PM Work on creating buttons
 
 #**2/15**  
+
 3:00 PM - 5:20 PM Work on creating buttons
 
 #**2/16**  
+
 4:00 PM - 6:00 PM Group meeting  
 7:00 PM - 8:15 PM More work on buttons
 
 #**2/18**  
+
 3:25 PM - 4:50 PM Reloading buttons on click
 
 #**2/19**  
+
 4:00 PM - 5:30 PM Javascript and button reloading
 6:55 PM - 7:50 PM Group Meeting
 
 #**2/20**  
+
 11:00 AM - 2:00 PM Group Meeting
 
 #**2/28**  
+
 4:00 PM - 4:30 PM Group Meeting
 
 #**3/2**  
+
 4:00 PM - 5:00 PM Group Meeting
 
 #**3/3**  
+
 6:10 PM - 7:25 PM Work on button view
 
 #**3/13**  
+
 3:25 PM - 4:30 PM Work on button view
 
 **Total time:** 2745 minutes
