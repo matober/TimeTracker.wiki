@@ -84,7 +84,7 @@ Completion of Git boot camp
 4:00 PM - 5:30 PM Javascript and button reloading
 6:55 PM - 7:50 PM Group Meeting
 
-#**2/20** 
+#**2/20**  
 11:00 AM - 2:00 PM Group Meeting
 
 #**2/28**  
