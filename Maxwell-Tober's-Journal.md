@@ -96,7 +96,7 @@ Completion of Git boot camp
 #**3/3**  
 6:10 PM - 7:25 PM Work on button view
 
-#**3/13**
+#**3/13**  
 3:25 PM - 4:30 PM Work on button view
 
 **Total time:** 2745 minutes
