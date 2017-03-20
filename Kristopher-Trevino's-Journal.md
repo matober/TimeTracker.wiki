@@ -109,3 +109,32 @@ Total Work so far: 1720 mins
       
 
 Total time worked so far: 2915
+
+2/26/17
+8:00 pm - 10:00 pm Attempted to create drag and drop features for project to organize activities
+
+3/1/17
+10:20 am - 11:00 am Continued to work on drag and drop feature
+
+3/2/17
+3:00 pm - 5:00 pm Team meeting - updated each other on progress, created working drag and drop feature with javascript
+
+3/14/17
+4:00 pm - 4:45 pm Team meeting - updated each other on work completed over spring break
+
+3/16/17
+7:00 am - 9:00 am Attempted to create sortable tables in bootstrap
+4:00 pm - 6:00 pm Team meeting - resolved merge conflicts with my and Andy's code
+8:30 pm - 9:30 pm Attempted to incorporate sortable drag and drop feature with Andy's code
+10:00 pm - 10:30 pm Continued to fix issues drag and drop issues
+
+3/17/17
+8:10 pm - 8:40 pm Attempted to redesign and fix layout of the application
+
+3/19/17
+3:30 pm - 7:30 pm Attempted to make javascript call to be able to update display without refreshing page, also attempted to redesign code
+
+3/20/17
+11:00 am - 1:00 pm Team meeting creating sprint 2 report and sprint 2 presentation slides.
+
+Total Time Worked so far: 3960
