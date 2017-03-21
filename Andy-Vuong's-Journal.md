@@ -233,4 +233,4 @@
 
   Found some solutions for the unique panels problem and researched on editing with rails to get an understanding for it
 
-**Total Time Spent: 2254 min.**
+**Total Time Spent: 3089 min.**
