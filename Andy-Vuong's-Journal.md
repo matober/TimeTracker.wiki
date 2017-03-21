@@ -171,4 +171,66 @@
 
   Group meeting to merge code and finish up Sprint 1 report and presentation
 
+# 02-21-17
+
+  2:00 PM - 2:30 PM
+
+  Group meeting to discuss future plans for project
+
+# 02-26-17
+
+  8:30 PM - 9:40 PM
+
+  Researched and worked on ideas for activity hierarchy
+
+# 03-03-17
+
+  9:00 AM - 10:00 AM
+  
+  Impromptu group meeting to discuss current progress
+
+# 03-07-17
+
+  8:30 PM - 10:00 PM
+
+  Attempted to work on render but ran into bugs and researched some solutions to no avail
+
+# 03-08-17
+
+  8:30 PM - 10:00 PM
+
+  Worked on fixing the bugs from the previous day and fixed most of them
+
+# 03-09-17
+
+  8:30 PM - 10:15 PM
+
+  Created a category model, view, and controller for activity hierarchy.
+  Also managed to get render working and rendered the create pages for both activity and category
+
+# 03-14-17
+
+  2:30 PM - 4:30 PM
+
+  Worked on some Javascript for the display page. Managed to create buttons to hide/show the rendered
+  create pages
+
+# 03-16-17
+
+  3:45 PM - 5:45 PM
+
+  Helped merged my code with Kristopher's to combine hierarchy and manual organization into a single code
+
+# 03-17-17
+
+  9:00 AM - 9:30 AM
+
+  Meeting with customer to update progress and potential solutions for my unique panels problem
+
+# 03-19-17
+
+  2:00 PM - 4:00 PM 
+
+  Found some solutions for the unique panels problem and researched on editing with rails to get an understanding for it
+
 **Total Time Spent: 2254 min.**
