@@ -233,7 +233,7 @@
 
   Found some solutions for the unique panels problem and researched on editing with rails to get an understanding for it
 
-# 03-21-17
+# 03-20-17
 
   11:00 AM - 1:00 PM
 
