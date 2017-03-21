@@ -233,4 +233,10 @@
 
   Found some solutions for the unique panels problem and researched on editing with rails to get an understanding for it
 
-**Total Time Spent: 3089 min.**
+# 03-21-17
+
+  11:00 AM - 1:00 PM
+
+  Group meeting to work on Sprint 2 report and presentations as well as discuss future plans for Sprint 3
+
+**Total Time Spent: 3209 min.**
