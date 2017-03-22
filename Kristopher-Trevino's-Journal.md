@@ -138,3 +138,9 @@ Total time worked so far: 2915
 11:00 am - 1:00 pm Team meeting creating sprint 2 report and sprint 2 presentation slides.
 
 Total Time Worked so far: 3960
+
+3/21/17 
+4:00 pm - 5:30 pm Team meeting - Talked about next steps, worked on redesigning layout of activities page.
+
+3/22/17
+1:00 pm - 1:30 pm Worked on rendering different html file with javascript
