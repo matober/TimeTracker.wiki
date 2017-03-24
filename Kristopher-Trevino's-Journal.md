@@ -144,3 +144,9 @@ Total Time Worked so far: 3960
 
 3/22/17
 1:00 pm - 1:30 pm Worked on rendering different html file with javascript
+
+3/23/17
+3:00 pm - 3:30 pm Worked on redesigning Activities Page Layout
+
+3/23/17
+4:00 pm - 6:00 pm Continued fixing Activities page layout, troubleshooting jquery sortable method.
