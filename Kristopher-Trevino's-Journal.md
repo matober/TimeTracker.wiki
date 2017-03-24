@@ -148,5 +148,5 @@ Total Time Worked so far: 3960
 3/23/17
 3:00 pm - 3:30 pm Worked on redesigning Activities Page Layout
 4:00 pm - 6:00 pm Continued fixing Activities page layout, troubleshooting jquery sortable method.
-8:00 pm - 11:00 pm Continued to troubleshoot jquery sortable method, created buttons for deleting activities.
+8:00 pm - 11:00 pm Continued to troubleshoot jquery sortable method, Watched additional Rails app tutorial, created buttons for deleting activities.
 
