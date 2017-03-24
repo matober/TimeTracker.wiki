@@ -146,7 +146,11 @@ Total Time Worked so far: 3960
 1:00 pm - 1:30 pm Worked on rendering different html file with javascript
 
 3/23/17
-3:00 pm - 3:30 pm Worked on redesigning Activities Page Layout
+3:00 pm - 3:30 pm Worked on redesigning Activities Page Layout.
 4:00 pm - 6:00 pm Continued fixing Activities page layout, troubleshooting jquery sortable method.
 8:00 pm - 11:00 pm Continued to troubleshoot jquery sortable method, Watched additional Rails app tutorial, created buttons for deleting activities.
+
+3/24/17
+7:30 am - 8:45 am Worked on creating Tree for database. 
+10:00 am - 12:00 pm Was able to get rename activity feature working but does not update to database, spent time troubleshooting that.
 
