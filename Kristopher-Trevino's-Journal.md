@@ -154,3 +154,8 @@ Total Time Worked so far: 3960
 7:30 am - 8:45 am Worked on creating Tree for database. 
 10:00 am - 12:00 pm Was able to get rename activity feature working but does not update to database, spent time troubleshooting that.
 
+3/28/17
+3:00 pm - 5:15 pm Team meeting, merged code together and created issues for sprint 3, also trying to fix edit functionality for project
+
+3/29/17
+10:30 am - 
