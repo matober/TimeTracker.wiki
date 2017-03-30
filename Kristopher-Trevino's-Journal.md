@@ -158,4 +158,7 @@ Total Time Worked so far: 3960
 3:00 pm - 5:15 pm Team meeting, merged code together and created issues for sprint 3, also trying to fix edit functionality for project
 
 3/29/17
-10:30 am - 
+10:30 am - 12:00 pm Worked on creating the hide functionality to hide activities using JQuery
+3:30 pm - 6:00 pm worked on creating tree database, worked on fixing the hide function, and worked on edit function
+8:00 pm - 10:25 pm Continued to troubleshoot hide functionality, got something working but not exactly like I would like
+10:25 pm - 11:15 pm Continued to work on the edit functionality, still having trouble getting it to work. 
