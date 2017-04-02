@@ -162,3 +162,6 @@ Total Time Worked so far: 3960
 3:30 pm - 6:00 pm worked on creating tree database, worked on fixing the hide function, and worked on edit function
 8:00 pm - 10:25 pm Continued to troubleshoot hide functionality, got something working but not exactly like I would like
 10:25 pm - 11:15 pm Continued to work on the edit functionality, still having trouble getting it to work. 
+
+4/1/17
+8:00 pm - 8:45 pm Successfully able to hide activities with JavaScript
