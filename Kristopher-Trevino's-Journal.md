@@ -164,4 +164,13 @@ Total Time Worked so far: 3960
 10:25 pm - 11:15 pm Continued to work on the edit functionality, still having trouble getting it to work. 
 
 4/1/17
+2:00 pm - 4:00 pm Attempted to save hidden activities to database.
 8:00 pm - 8:45 pm Successfully able to hide activities with JavaScript
+
+4/4/17
+2:45 pm - 5:30 pm Team meeting attempted to save hidden activities to database. Merged code with Andy, and troubleshooted issues.
+
+4/6/17 
+10:00 am - 12:30 pm Successfully able to hide activities and save studies to database.
+3:00 pm - 6:00 pm Team meeting - organized poster, worked on fixing edit activities functionality.
+6:30 pm - 8:15 pm Continued to troubleshoot trouble with fixing edit activities. 
