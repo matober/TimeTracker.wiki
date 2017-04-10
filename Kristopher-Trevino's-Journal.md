@@ -174,3 +174,10 @@ Total Time Worked so far: 3960
 10:00 am - 12:30 pm Successfully able to hide activities and save studies to database.
 3:00 pm - 6:00 pm Team meeting - organized poster, worked on fixing edit activities functionality.
 6:30 pm - 8:15 pm Continued to troubleshoot trouble with fixing edit activities. 
+
+4/8/17
+6:00 pm - 9:00 pm Troubleshooted JQuery methods for edit functionality
+
+4/9/17
+1:30 pm - 4:00 pm Successfully got edit functionality to work via JQuery
+5:00 pm - 6:45 pm Team meeting - completed sprint 3 report and presentation.
