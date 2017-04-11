@@ -144,7 +144,7 @@ Completion of Git boot camp
 
 # **3/25**
 
-1:05 PM - 4:40 PM Trying to finish up buttons and database calls
+1:05 PM - 4:40 PM Trying to finish up buttons and database calls  
 5:20 PM - 7:45 PM Got buttons and database to work together
 
 # **3/27**
@@ -181,7 +181,7 @@ Completion of Git boot camp
 
 # **4/9**
 
-11:30 AM - 3:50 PM More work to try to preserve data on day swap
+11:30 AM - 3:50 PM More work to try to preserve data on day swap  
 5:00 PM - 7:00 PM Group meeting on Google Hangouts to work on the sprint 3 report and presentation
 
 **Total time:** 5200 minutes
