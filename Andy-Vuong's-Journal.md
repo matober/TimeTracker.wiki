@@ -239,4 +239,125 @@
 
   Group meeting to work on Sprint 2 report and presentations as well as discuss future plans for Sprint 3
 
+# 03-21-17
+  
+  3:45 PM - 5:30 PM
+  
+   Group meeting at library to continue work on project and discuss future goals
+
+# 03-25-17
+
+  8:30 PM - 9:30 PM
+  
+  Researched some AJAX to understand how it works and how to implement it
+
+# 03-26-17
+
+  9:00 PM - 10:00 PM
+
+  Continued research on AJAX and looked up some examples
+
+# 03-27-17
+
+  6:00 PM - 8:30 PM
+
+  Managed to implement AJAX into the code so creating activities does not require a full page refresh
+
+# 03-28-17
+
+  3:30 PM - 5:30 PM
+
+  Pulled Kris' code and implemented AJAX into his code as my changes were not too significant
+  Begun work on associating activities and categories
+
+# 03-29-17
+
+  8:30 PM - 9:30 PM
+
+  Continued work on associating activities and categories as well as getting the collapsible list to display correctly
+
+# 03-30-17
+
+  10:00 AM - 10:30 AM
+ 
+  Finished work on association between activities and categories
+  Also finished work on displaying categories as collapsible lists as well as displaying activities within the list
+
+  4:00 PM - 5:30 PM
+
+  Attempted to help Kris' fix his Javascript issues at the group meeting
+  
+# 03-31-17
+  
+  9:00 AM - 9:30 AM
+  
+  Meeting with client to update current progress and any issues we had, particularly the Javascript issues from the 
+  previous day
+
+# 04-02-17
+ 
+  8:30 PM - 10:30 PM
+
+  Attempted to fix issues involving the buttons with AJAX 
+
+# 04-04-17
+
+  3:30 PM - 5:30 PM
+
+  Group meeting to continue work on the project 
+  I was assigned with User Account creation and authentication
+
+# 04-06-17
+
+  4:00 PM - 6:00 PM
+
+  Group meeting to work on poster 
+
+# 04-07-17
+
+  9:00 AM - 9:30 AM
+
+  Meeting with client to update current plans and progress
+
+# 04-08-17
+
+  8:00 PM - 11:00 PM
+
+  Worked on account creation
+  Ran into a problem where we mistakenly left two definitions of a user model within the same file
+  This resulted in some errors that were not fixed until the next day
+  
+  Also setup AuthLogic and prepared the necessary models, controllers, and views to get it working
+
+# 04-09-17
+
+  1:00 PM - 1:45 PM
+
+  Fixed the problem from the previous day and user account creation is working
+  Test files were also created to test the validations of user model
+
+  5:00 PM - 7:00 PM
+ 
+   Google Hangout meeting with group to work on Sprint 3 report and documents
+
+# 04-10-17
+  
+  10:40 PM - 11:15 PM
+
+  Impromptu meeting to work on poster
+
+# 04-11-17
+  
+  10:00 AM - 10:45 AM
+
+  Fixed an issue involving the password so user should be able to log in after signing out
+  More testing is required 
+  Also cleaned up a bit of the code and pushed it to a backup branch just in case of critical failure
+
+  
+  
+
+
+  
+
 **Total Time Spent: 3209 min.**
