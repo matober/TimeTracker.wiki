@@ -181,3 +181,8 @@ Total Time Worked so far: 3960
 4/9/17
 1:30 pm - 4:00 pm Successfully got edit functionality to work via JQuery
 5:00 pm - 6:45 pm Team meeting - completed sprint 3 report and presentation.
+
+4/10/17
+9:00 pm - 10:00 pm Completed poster presentation
+
+Total Hours so far: 6435 mins
