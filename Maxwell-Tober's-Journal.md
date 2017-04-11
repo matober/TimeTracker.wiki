@@ -114,4 +114,74 @@ Completion of Git boot camp
 
 4:00 PM - 4:30 PM Group Meeting
 
-**Total time:** 2775 minutes
+# **3/16**
+
+4:00 PM - 6:00 PM Group Meeting, work on database calls with buttons
+
+# **3/17**
+
+3:25 PM - 5:35 PM More work on database calls
+
+# **3/18**
+
+2:20 PM - 6:30 PM Troubleshooting issues with buttons, posting questions online
+
+# **3/20**
+
+11:00 PM - 1:00 PM Team meeting, finishing sprint 2 report and slides
+
+# **3/21** 
+
+4:00 PM - 5:30 PM Team meeting trying to fix issues with multiple buttons and database calls
+
+# **3/22**
+
+3:30 PM - 4:30 PM Basic work setting up a scroll bar to swap hours
+
+# **3/23**
+
+4:00 PM - 6:00 PM Group meeting, trying to solve multiple buttons not working
+
+# **3/25**
+
+1:05 PM - 4:40 PM Trying to finish up buttons and database calls
+5:20 PM - 7:45 PM Got buttons and database to work together
+
+# **3/27**
+
+4:55 PM - 6:00 PM More scroll bar attempts, start to look into jScrollPane
+
+# **3/29**
+
+1:30 PM - 2:15 PM Try to get a little done with jScrollPane
+
+# **4/1**
+
+3:20 PM - 4:30 PM More work on scroll bars
+
+# **4/2**
+
+5:05 PM - 7:40 PM Got scroll bars working to swap between hours
+
+# **4/3**
+
+2:30 PM - 6:30 PM Day swapping functionality has begun
+
+# **4/4**
+
+4:00 PM - 5:30 PM Group meeting, discussing progress and new goals
+
+# **4/6**
+
+4:00 PM - 6:00 PM Group meeting for the poster
+
+# **4/7**
+
+1:00 PM - 2:15 PM Swapping between days works, but need to store data on swap back
+
+# **4/9**
+
+11:30 AM - 3:50 PM More work to try to preserve data on day swap
+5:00 PM - 7:00 PM Group meeting on Google Hangouts to work on the sprint 3 report and presentation
+
+**Total time:** 5200 minutes
