@@ -186,3 +186,34 @@ Total Time Worked so far: 3960
 9:00 pm - 10:00 pm Completed poster presentation
 
 Total Hours so far: 6435 mins
+
+4/15/17 
+8:30 pm - 8:45 pm Pulled new code and ran locally
+
+4/16/17
+11:00 am - 12:00 pm Worked on fixing sorting
+5:30 pm - 6:30 pm Continued to work on sorting, need to create list item inside category
+
+4/17/17
+5:00 pm - 7:00 pm Worked on fixing sorting
+
+4/18/17 4:00 pm - 6:00 pm Fixed sorting
+7:40 pm - 8:40 pm Fixed delete with ajax
+9:00 pm - 10:00 pm Worked with ajax to hide items
+
+4/20/17 
+4:00 pm - 6:30 pm Team meeting, merged code together
+
+4/22/17
+6:30 pm - 9:00 pm Team meeting finishing up final report and merging code together
+
+4/23/17
+12:00 pm - 5:30 pm Fixing bugs, merging code, deploying, worked on report and lightning talks
+
+4/24/17
+6:30 pm - 7:30 pm Commented code
+
+4/25/17
+12:00 pm - 3:30 pm Finished report and practice lightning talks presentation.
+
+Total time spent: 7830 min -> 130.5 hours
