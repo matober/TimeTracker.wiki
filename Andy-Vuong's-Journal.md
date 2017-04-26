@@ -441,4 +441,4 @@
 
   
 
-**Total Time Spent: 4669 min.**
+**Total Time Spent on Project: 6124 min. or about 102 hours**
