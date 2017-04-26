@@ -354,8 +354,89 @@
   More testing is required 
   Also cleaned up a bit of the code and pushed it to a backup branch just in case of critical failure
 
-  
-  
+# 04-13-17
+
+  4:00 PM - 5:45 PM
+
+  Group meeting with team to work out some bugs and discuss future progress.
+  Worked on linking activities and categories to users
+
+# 04-14-17
+
+   9:00 AM - 9:30 AM
+
+   Meeting with client to update them on progress
+
+# 04-15-17
+
+  8:00 PM - 10:00 PM
+
+  Finished up linking activities and categories to the user
+
+# 04-18-17
+
+  3:00 PM - 6:00 PM
+
+  Group meeting to attempt a merge and deploy the code. One of our teammates ran into troubles merging the code so we just
+  simply merged two of our codes together and started organizing it
+
+# 04-20-17
+
+  4:00 PM - 8:00 PM
+
+  Group meeting to continue merging code as well as discuss future plans regarding the final deliverables.
+  We also restructured our code and finished up organizing our code by deleting any unnecessary files and lines of code
+
+# 04-21-17
+
+  9:00 AM - 9:30 AM
+
+  Meeting with our client to update them on progress 
+  I was also assigned to make buttons as backup just in case our teammate could not fix the existing ones
+
+  3:00 PM - 6:15 PM
+
+  Worked on backup buttons and got them working. Buttons are able to increase and decrease time to the appropriate 
+  activity. Time display updated accordingly. These buttons are kept as backup.
+
+# 04-22-17
+
+  2:00 PM - 3:00 PM
+  Worked on commenting the code and final organizations.
+
+  6:30 PM - 8:00 PM
+
+  Google hangout meeting with group to work on the final report
+
+# 04-23-17
+
+  12:00 PM - 12:30 PM
+
+   Fixed some minor bugs and pushed the code
+
+  3:00 PM - 4:45 PM
+
+   Google hangout meeting to finish up the final report and the lightning talk slides as well as talk about any other 
+   deliverables we need to finish up
+
+# 04-24-17
+
+  2:15 PM - 4:00 PM
+
+  Meeting with group at the library to fix up any problems our teammate who has to deploy to Heroku had. We also talked 
+  about who was going to talk about what for the lightning talk the next day
+
+# 04-25-17
+
+   4:45 PM - 5:15 PM
+
+   Teammate had problems with buttons and due to time constraints, I was working on the backup buttons I made earlier. We 
+   managed to solve the problem so my backup buttons were not used
+
+   6:00 PM - 8:15 PM
+
+   Capstone Final Presentation and showed off our project
+
 
 
   
