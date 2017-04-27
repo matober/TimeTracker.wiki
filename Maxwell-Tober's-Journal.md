@@ -182,7 +182,7 @@ Completion of Git boot camp
 # **4/9**  
 
 11:30 AM - 3:50 PM More work to try to preserve data on day swap  
-5:00 PM - 7:00 PM Group meeting on Google Hangouts to work on the sprint 3 report and presentation
+5:00 PM - 7:00 PM Group meeting on Google Hangouts to work on the sprint 3 report and presentation  
 
 # **4/10**  
 
@@ -222,25 +222,25 @@ Completion of Git boot camp
 
 # **4/22**  
 
-2:00 PM - 6:25 PM Work on fixing up the rest of my code so that I can integrate it with the others.
-6:30 PM - 8:00 PM Google hangouts working on final report
+2:00 PM - 6:25 PM Work on fixing up the rest of my code so that I can integrate it with the others.  
+6:30 PM - 8:00 PM Google hangouts working on final report  
 
 # **4/23**  
 
-3:00 PM - 4:50 PM Hangouts meeting with the group, discuss issues with Heroku deployment and try to resolve some of them while the rest of the group works on the lightning talk slides
+3:00 PM - 4:50 PM Hangouts meeting with the group, discuss issues with Heroku deployment and try to resolve some of them while the rest of the group works on the lightning talk slides  
 
 # **4/24**  
 
-2:15 PM - 4:00 PM Group meeting, finally get Heroku working, discuss what is left to finish before the next day including the video and who will talk on the lightning talk slides
-6:00 PM - 10:30 PM Work on integrating my code with the others in order to finalize everything
+2:15 PM - 4:00 PM Group meeting, finally get Heroku working, discuss what is left to finish before the next day including the video and who will talk on the lightning talk slides  
+6:00 PM - 10:30 PM Work on integrating my code with the others in order to finalize everything  
 
 # **4/25**  
 
-6:30 AM - 10:00 AM Attempting to fix up the rest of the code and try to make it look nicer by removing some of the html issues that were present
-1:30 PM - 3:45 PM Fixing up last minute issues and then attempt a merge to get the latest code changes and comments, end up breaking the code because there were many more changes than I thought there were
-5:00 PM - 5:45 PM Get merge sorted out and manage to get the final version pushed up along with the Heroku deployment
-6:00 PM - 8:00 PM Final Presentations
-9:30 PM - 10:30 PM Work on the video to be posted to Github
+6:30 AM - 10:00 AM Attempting to fix up the rest of the code and try to make it look nicer by removing some of the html issues that were present  
+1:30 PM - 3:45 PM Fixing up last minute issues and then attempt a merge to get the latest code changes and comments, end up breaking the code because there were many more changes than I thought there were  
+5:00 PM - 5:45 PM Get merge sorted out and manage to get the final version pushed up along with the Heroku deployment  
+6:00 PM - 8:00 PM Final Presentations  
+9:30 PM - 10:30 PM Work on the video to be posted to Github  
 
 
 **Total time:** 7825 minutes
