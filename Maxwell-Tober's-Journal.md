@@ -202,19 +202,19 @@ Completion of Git boot camp
 
 # **4/16**  
 
-4:00 PM - 7:30 PM Still dealing with some issues but starting to work through it
+4:00 PM - 7:30 PM Still dealing with some issues refactoring code but starting to work through it
 
 # **4/17**  
 
-1:15 PM - 3:30 PM Worked some more on fixing the code, mostly working at this point
+1:15 PM - 3:30 PM Worked some more on refactoring the code, mostly working at this point
 
 # **4/18**  
 
-4:00 PM - 6:00 PM Group meeting merging code, some issues getting everything together but working through it
+4:00 PM - 6:00 PM Group meeting merging code, problems with merge conflicts but working through them
 
 # **4/20** 
  
-4:00 PM - 6:00 PM Group meeting, begin work on deploying to Heroku. Have a large amount of database related issues in attempts to get it working.
+4:00 PM - 6:00 PM Group meeting, begin work on deploying to Heroku. Have a large amount of database related problems in attempts to get it working.
 
 # **4/21**  
 
